@@ -24,7 +24,7 @@ public class Scope {
             // int a = 10; // ❌ error: main() mein pehle se hai
         }
         // System.out.println(i); // ❌ error: loop ke bahar 'i' nahi hai
-
+ 
         // Method scope wala function call
         random(95);
     }
